@@ -1,0 +1,49 @@
+{
+  "mod": "geo-evolution",
+  "tests": [
+    "tests/logic.lua",
+    "tests/prototypes.lua"
+  ],
+  "cases": {
+    "base": {
+      "benchmark": {
+        "mod": "tests/geo-test",
+        "ticks": 3601,
+        "marker": "GEO PASS"
+      },
+      "expect": {
+        "unit-spawner/geo-10-biter-spawner/spawning_cooldown/0": 255,
+        "unit-spawner/geo-20-biter-spawner/max_health": 3500
+      }
+    },
+    "k2se": {
+      "enable": [
+        "Krastorio2",
+        "space-exploration",
+        "space-exploration-postprocess"
+      ],
+      "versions": {
+        "Krastorio2": "2.1.4",
+        "space-exploration": "0.7.64",
+        "space-exploration-postprocess": "0.7.8",
+        "Krastorio2Assets": "2.1.0",
+        "Krastorio2MenuSimulations": "2.1.0",
+        "flib": "0.17.2",
+        "aai-containers": "0.4.0",
+        "aai-industry": "0.7.5",
+        "alien-biomes": "0.8.1",
+        "jetpack": "0.5.1",
+        "robot_attrition": "99.7.0",
+        "shield-projector": "0.3.0",
+        "space-exploration-graphics": "0.7.7",
+        "space-exploration-graphics-2": "0.7.3",
+        "space-exploration-graphics-3": "0.7.3",
+        "space-exploration-graphics-4": "0.7.3",
+        "space-exploration-graphics-5": "0.7.5",
+        "informatron": "0.5.0",
+        "aai-signal-transmission": "0.6.0",
+        "alien-biomes-graphics": "0.8.0"
+      }
+    }
+  }
+}

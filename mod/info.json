@@ -1,0 +1,10 @@
+{
+  "name": "geo-evolution",
+  "version": "0.1.0",
+  "title": "GeoEvolution",
+  "author": "thelordodin",
+  "homepage": "https://github.com/yuyaryshev/FactorioMod_GeoEvolution",
+  "description": "Nauvis nests evolve with distance. No time, pollution or destruction pressure on Nauvis. Back up existing saves before enabling.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.28", "? space-exploration", "? space-exploration-postprocess", "? Krastorio2", "? ArmouredBiters", "? SchallEndgameEvolution21Compat", "? sei-captive-biters-2", "! enemy-distance-evolution"]
+}

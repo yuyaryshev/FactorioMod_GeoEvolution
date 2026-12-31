@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-31
+  Features:
+    - Distance-based enemy nests on Nauvis, resource bonus and Space Exploration radius support.
+  Info:
+    - Adapted from Enemy Distance Evolution by matix2267 under MIT.
